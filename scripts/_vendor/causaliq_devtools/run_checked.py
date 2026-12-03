@@ -1,4 +1,4 @@
-# generated from causaliq@c7917d9e7fa8466b07548514cdf37d494b861321 src/causaliq/devtools/run_checked.py - do not edit
+# generated from causaliq@70636fae2d2bad6c3ee5028ba59e3554667f2e10 src/causaliq/devtools/run_checked.py - do not edit
 """Launch a long-running command and wait for an exit-code artefact.
 
 Completion is defined by ``<log>.exit``, never by console output: ``run``

@@ -1,4 +1,4 @@
-# generated from causaliq@c7917d9e7fa8466b07548514cdf37d494b861321 src/causaliq/devtools/templates.py - do not edit
+# generated from causaliq@70636fae2d2bad6c3ee5028ba59e3554667f2e10 src/causaliq/devtools/templates.py - do not edit
 # Usage: .\scripts\activate.ps1 [310|311|312|313|314]
 # Defaults to Python 3.12
 param(

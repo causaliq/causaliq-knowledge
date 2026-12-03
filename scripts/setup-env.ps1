@@ -1,4 +1,4 @@
-# generated from causaliq@c7917d9e7fa8466b07548514cdf37d494b861321 src/causaliq/devtools/templates.py - do not edit
+# generated from causaliq@70636fae2d2bad6c3ee5028ba59e3554667f2e10 src/causaliq/devtools/templates.py - do not edit
 # Usage: .\scripts\setup-env.ps1 [-ExistingOnly] [-Help]
 param(
     [switch]$ExistingOnly,
@@ -29,10 +29,10 @@ foreach ($key in $Environments.Keys) {
     if (-not (Test-Path $envPath)) {
         Write-Host "Creating $envPath (Python $version)"
         py -$version -m venv $envPath
-    }
-    if ($LASTEXITCODE -ne 0) {
-        Write-Host "Python $version is not available; skipped"
-        continue
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "Python $version is not available; skipped"
+            continue
+        }
     }
     $python = "$envPath\Scripts\python.exe"
     $index = @("--extra-index-url", "https://test.pypi.org/simple/")

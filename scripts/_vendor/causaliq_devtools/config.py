@@ -1,4 +1,4 @@
-# generated from causaliq@c7917d9e7fa8466b07548514cdf37d494b861321 src/causaliq/devtools/config.py - do not edit
+# generated from causaliq@70636fae2d2bad6c3ee5028ba59e3554667f2e10 src/causaliq/devtools/config.py - do not edit
 """Read the ``[tool.causaliq]`` block from a package ``pyproject.toml``.
 
 ``devtools`` must stay stdlib-only on Python 3.10, where ``tomllib`` does not

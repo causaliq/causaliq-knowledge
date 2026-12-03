@@ -1,4 +1,4 @@
-# generated from causaliq@c7917d9e7fa8466b07548514cdf37d494b861321 src/causaliq/devtools/processes.py - do not edit
+# generated from causaliq@70636fae2d2bad6c3ee5028ba59e3554667f2e10 src/causaliq/devtools/processes.py - do not edit
 """Platform helpers for launching and terminating command trees.
 
 The behaviour differs enough between Windows and POSIX that keeping it in one

@@ -1,12 +1,12 @@
 # CausalIQ Knowledge - Development Roadmap
 
-**Last updated**: November 27, 2026  
-
 This project roadmap fits into the [overall ecosystem roadmap](https://causaliq.org/projects/ecosystem_roadmap/)
+
+**Last updated**: December 3, 2026  
 
 ## 🚧 Under Development
 
-### v0.7.0 Legacy Reference [December 2026]
+### v0.7.0 Causal Leakage [December 2026]
 
 1. ✅ [Refactor all modules to meet development guidelines](current_task.md)
 1. ✅ Support Python 3.10-14, with 3.12 as default
@@ -31,7 +31,11 @@ generation.
 
 ## 🛣️ Upcoming Releases (speculative)
 
-### Release v0.8.0 - LLM Provider Cost Tracking
+### Release v0.8.0 - Legacy Reference
+
+Support for deriving knowledge from reference networks and migration of functionality from legacy discovery repo
+
+### Release v0.9.0 - LLM Provider Cost Tracking
 
 Query LLM provider APIs for usage and cost statistics.
 
@@ -41,13 +45,10 @@ Query LLM provider APIs for usage and cost statistics.
 - CLI `llm costs` command
 - Cache savings analysis
 
-### Release v0.9.0 - Enhanced LLM Context
+### Release v0.10.0 - Enhanced LLM Context
 
 Background literature supplied to LLMs
 
 
-### Release v0.7.0 - Legacy Reference
-
-Support for deriving knowledge from reference networks and migration of functionality from legacy discovery repo
 
 
