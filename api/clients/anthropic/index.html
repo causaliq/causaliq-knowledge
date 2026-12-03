@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -3159,7 +3159,7 @@ directly with the Anthropic API.</p>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1"># Create client with custom config</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">config</span> <span class="o">=</span> <span class="n">AnthropicConfig</span><span class="p">(</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">model</span><span class="o">=</span><span class="s2">&quot;claude-sonnet-4-20250514&quot;</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">model</span><span class="o">=</span><span class="s2">"claude-sonnet-4-20250514"</span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n">temperature</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n">max_tokens</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">)</span>
@@ -3167,8 +3167,8 @@ directly with the Anthropic API.</p>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="c1"># Make a completion request</span>
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="n">messages</span> <span class="o">=</span> <span class="p">[</span>
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="p">{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;system&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="s2">&quot;You are a helpful assistant.&quot;</span><span class="p">},</span>
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="p">{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="s2">&quot;What is 2+2?&quot;</span><span class="p">},</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="p">{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"system"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"You are a helpful assistant."</span><span class="p">},</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="p">{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"What is 2+2?"</span><span class="p">},</span>
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="p">]</span>
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">completion</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">content</span><span class="p">)</span>
@@ -3197,16 +3197,54 @@ directly with the Anthropic API.</p>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig" class="headerlink" title="Permanent link">&para;</a></h3>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">AnthropicConfig</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;claude-sonnet-4-20250514&quot;</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"claude-sonnet-4-20250514"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(timeout)">timeout</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">30.0</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicConfig(MAX_OUTPUT_TOKENS)">MAX_OUTPUT_TOKENS</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">16384</span><span class="p">,</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            AnthropicConfig
+
+
+  
+      dataclass
+   (causaliq_knowledge.llm.anthropic_client.AnthropicConfig)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig" id="mermaid-link-causaliq_knowledge.llm.anthropic_client.AnthropicConfig"></a>
+                  <a class="autorefs autorefs-internal" title="            LLMConfig
+
+
+  
+      dataclass
+   (causaliq_knowledge.llm.base_client.LLMConfig)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMConfig" id="mermaid-link-causaliq_knowledge.llm.base_client.LLMConfig"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.anthropic_client.AnthropicConfig">
+              flowchart TD
+              causaliq_knowledge.llm.anthropic_client.AnthropicConfig[AnthropicConfig]
+              causaliq_knowledge.llm.base_client.LLMConfig[LLMConfig]
+
+                              causaliq_knowledge.llm.base_client.LLMConfig --> causaliq_knowledge.llm.anthropic_client.AnthropicConfig
+                
+
+
+              click causaliq_knowledge.llm.anthropic_client.AnthropicConfig href "" "causaliq_knowledge.llm.anthropic_client.AnthropicConfig"
+              click causaliq_knowledge.llm.base_client.LLMConfig href "" "causaliq_knowledge.llm.base_client.LLMConfig"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.anthropic_client.AnthropicConfig');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Configuration for Anthropic API client.</p>
@@ -3279,7 +3317,7 @@ directly with the Anthropic API.</p>
       class-attribute
       instance-attribute
    (causaliq_knowledge.llm.anthropic_client.AnthropicConfig.api_key)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig.api_key">api_key</a></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>)
+              (<code><span title="str">str</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Anthropic API key (falls back to ANTHROPIC_API_KEY env var).</p>
@@ -3288,6 +3326,41 @@ directly with the Anthropic API.</p>
     </ul>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>LLM</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Vendor API Clients</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#anthropic-client-api-reference">Anthropic Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#anthropicclient">AnthropicClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient">AnthropicClient</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3315,7 +3388,7 @@ directly with the Anthropic API.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3361,7 +3434,7 @@ directly with the Anthropic API.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig.api_key" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">api_key</span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">api_key</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3409,7 +3482,7 @@ directly with the Anthropic API.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig.model" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">model</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">&#39;claude-sonnet-4-20250514&#39;</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">model</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">'claude-sonnet-4-20250514'</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3509,15 +3582,43 @@ directly with the Anthropic API.</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">AnthropicClient</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="config (causaliq_knowledge.llm.anthropic_client.AnthropicClient(config))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient(config)">config</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            AnthropicConfig
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">AnthropicClient</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="config (causaliq_knowledge.llm.anthropic_client.AnthropicClient(config))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient(config)">config</a></span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="            AnthropicConfig
 
 
   
       dataclass
-   (causaliq_knowledge.llm.anthropic_client.AnthropicConfig)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig">AnthropicConfig</a></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
+   (causaliq_knowledge.llm.anthropic_client.AnthropicConfig)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig">AnthropicConfig</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            AnthropicClient (causaliq_knowledge.llm.anthropic_client.AnthropicClient)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient" id="mermaid-link-causaliq_knowledge.llm.anthropic_client.AnthropicClient"></a>
+                  <a class="autorefs autorefs-internal" title="            BaseLLMClient (causaliq_knowledge.llm.base_client.BaseLLMClient)" href="../../base_client/#causaliq_knowledge.llm.base_client.BaseLLMClient" id="mermaid-link-causaliq_knowledge.llm.base_client.BaseLLMClient"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.anthropic_client.AnthropicClient">
+              flowchart TD
+              causaliq_knowledge.llm.anthropic_client.AnthropicClient[AnthropicClient]
+              causaliq_knowledge.llm.base_client.BaseLLMClient[BaseLLMClient]
+
+                              causaliq_knowledge.llm.base_client.BaseLLMClient --> causaliq_knowledge.llm.anthropic_client.AnthropicClient
+                
+
+
+              click causaliq_knowledge.llm.anthropic_client.AnthropicClient href "" "causaliq_knowledge.llm.anthropic_client.AnthropicClient"
+              click causaliq_knowledge.llm.base_client.BaseLLMClient href "" "causaliq_knowledge.llm.base_client.BaseLLMClient"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.anthropic_client.AnthropicClient');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Direct Anthropic API client.</p>
@@ -3545,12 +3646,12 @@ print(response.content)</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient(config)" class="doc doc-heading doc-heading-parameter">              <b><code>config</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient(config)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="            AnthropicConfig
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient(config)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><a class="autorefs autorefs-internal" title="            AnthropicConfig
 
 
   
       dataclass
-   (causaliq_knowledge.llm.anthropic_client.AnthropicConfig)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig">AnthropicConfig</a>]</code>, default:
+   (causaliq_knowledge.llm.anthropic_client.AnthropicConfig)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicConfig">AnthropicConfig</a> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -3725,7 +3826,7 @@ print(response.content)</p>
   
       property
    (causaliq_knowledge.llm.anthropic_client.AnthropicClient.cache)" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cache">cache</a></code></b>
-              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Return the configured cache, if any.</p>
@@ -3800,7 +3901,7 @@ print(response.content)</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3822,7 +3923,7 @@ print(response.content)</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.API_VERSION" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">API_VERSION</span> <span class="o">=</span> <span class="s1">&#39;2023-06-01&#39;</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">API_VERSION</span> <span class="o">=</span> <span class="s1">'2023-06-01'</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3846,7 +3947,7 @@ print(response.content)</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.BASE_URL" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">BASE_URL</span> <span class="o">=</span> <span class="s1">&#39;https://api.anthropic.com/v1&#39;</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">BASE_URL</span> <span class="o">=</span> <span class="s1">'https://api.anthropic.com/v1'</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3892,7 +3993,7 @@ print(response.content)</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cache" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4056,10 +4157,10 @@ print(response.content)</p>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_build_cache_key</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="temperature (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature)">temperature</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="max_tokens (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens)">max_tokens</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><a class="autorefs autorefs-internal" title="sample_index (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index)">sample_index</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="temperature (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature)">temperature</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="max_tokens (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens)">max_tokens</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><a class="autorefs autorefs-internal" title="sample_index (causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index)">sample_index</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
 </span></code></pre></div>
 
@@ -4074,7 +4175,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4082,7 +4183,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature)" class="doc doc-heading doc-heading-parameter">              <b><code>temperature</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>, default:
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(temperature)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="float">float</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4092,7 +4193,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens)" class="doc doc-heading doc-heading-parameter">              <b><code>max_tokens</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>, default:
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(max_tokens)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="int">int</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4102,7 +4203,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index)" class="doc doc-heading doc-heading-parameter">              <b><code>sample_index</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>, default:
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_cache_key(sample_index)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="int">int</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4159,7 +4260,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_payload" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_build_payload</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_payload(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_payload(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_build_payload</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_payload(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._build_payload(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4180,12 +4281,12 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._cached_response" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_cached_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._cached_response(cache)">cache</span></span><span class="p">:</span> <span class="s1">&#39;TokenCache&#39;</span><span class="p">,</span> <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._cached_response(cache_key)">cache_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_cached_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._cached_response(cache)">cache</span></span><span class="p">:</span> <span class="s1">'TokenCache'</span><span class="p">,</span> <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._cached_response(cache_key)">cache_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
       dataclass
-   (causaliq_knowledge.llm.base_client.LLMResponse)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMResponse">LLMResponse</a></span><span class="p">]</span>
+   (causaliq_knowledge.llm.base_client.LLMResponse)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMResponse">LLMResponse</a></span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4206,7 +4307,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._parse_response" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_parse_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._parse_response(data)">data</span></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_parse_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._parse_response(data)">data</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4254,9 +4355,9 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_store_cached_entry</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(cache)">cache</span></span><span class="p">:</span> <span class="s2">&quot;TokenCache&quot;</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(cache)">cache</span></span><span class="p">:</span> <span class="s2">"TokenCache"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(cache_key)">cache_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(response)">response</span></span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
@@ -4265,8 +4366,8 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
    (causaliq_knowledge.llm.base_client.LLMResponse)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMResponse">LLMResponse</a></span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(request_id)">request_id</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(latency_ms)">latency_ms</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">],</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">],</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -4289,7 +4390,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient._timed_completion" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_timed_completion</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._timed_completion(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._timed_completion(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._timed_completion(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.anthropic_client.AnthropicClient._timed_completion(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
@@ -4316,7 +4417,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4336,7 +4437,7 @@ makes the API call and caches the result.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4388,8 +4489,8 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">complete_json</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4406,7 +4507,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4428,7 +4529,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="tuple">tuple</span>[<span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <a class="autorefs autorefs-internal" title="            LLMResponse
+              <code><span title="tuple">tuple</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None, <a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4455,7 +4556,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(**kwargs))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(**kwargs))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4472,7 +4573,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4566,7 +4667,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.list_models" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4578,14 +4679,14 @@ exports. Note: request_id is NOT part of the cache key.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>List of model identifiers</p>
           </div>
         </li>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>(e.g., ['claude-sonnet-4-20250514', ...]).</p>
@@ -4607,7 +4708,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4619,7 +4720,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache)" class="doc doc-heading doc-heading-parameter">              <b><code>cache</code></b>
-<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+<a href="#causaliq_knowledge.llm.anthropic_client.AnthropicClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>TokenCache instance for caching, or None to disable.</p>
@@ -4780,10 +4881,10 @@ exports. Note: request_id is NOT part of the cache key.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

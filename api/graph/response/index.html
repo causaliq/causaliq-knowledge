@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2989,10 +2989,10 @@ with robust JSON extraction.</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_knowledge.graph</span><span class="w"> </span><span class="kn">import</span> <span class="n">ProposedEdge</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">edge</span> <span class="o">=</span> <span class="n">ProposedEdge</span><span class="p">(</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">source</span><span class="o">=</span><span class="s2">&quot;smoking&quot;</span><span class="p">,</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">target</span><span class="o">=</span><span class="s2">&quot;lung_cancer&quot;</span><span class="p">,</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">source</span><span class="o">=</span><span class="s2">"smoking"</span><span class="p">,</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">target</span><span class="o">=</span><span class="s2">"lung_cancer"</span><span class="p">,</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">confidence</span><span class="o">=</span><span class="mf">0.95</span><span class="p">,</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">reasoning</span><span class="o">=</span><span class="s2">&quot;Well-established causal relationship from epidemiological studies&quot;</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">reasoning</span><span class="o">=</span><span class="s2">"Well-established causal relationship from epidemiological studies"</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">)</span>
 </span></code></pre></div>
 <p><strong>Attributes:</strong></p>
@@ -3007,12 +3007,12 @@ with robust JSON extraction.</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_knowledge.graph</span><span class="w"> </span><span class="kn">import</span> <span class="n">GenerationMetadata</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">metadata</span> <span class="o">=</span> <span class="n">GenerationMetadata</span><span class="p">(</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">model_name</span><span class="o">=</span><span class="s2">&quot;gemini-2.0-flash&quot;</span><span class="p">,</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">model_name</span><span class="o">=</span><span class="s2">"gemini-2.0-flash"</span><span class="p">,</span>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">prompt_tokens</span><span class="o">=</span><span class="mi">450</span><span class="p">,</span>
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">completion_tokens</span><span class="o">=</span><span class="mi">320</span><span class="p">,</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">view_level</span><span class="o">=</span><span class="s2">&quot;standard&quot;</span><span class="p">,</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">view_level</span><span class="o">=</span><span class="s2">"standard"</span><span class="p">,</span>
 </span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">disguised</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">output_format</span><span class="o">=</span><span class="s2">&quot;edge_list&quot;</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">output_format</span><span class="o">=</span><span class="s2">"edge_list"</span>
 </span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">)</span>
 </span></code></pre></div>
 <p><strong>Attributes:</strong></p>
@@ -3030,11 +3030,11 @@ with robust JSON extraction.</p>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">graph</span> <span class="o">=</span> <span class="n">GeneratedGraph</span><span class="p">(</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="n">edges</span><span class="o">=</span><span class="p">[</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>        <span class="n">ProposedEdge</span><span class="p">(</span><span class="n">source</span><span class="o">=</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">confidence</span><span class="o">=</span><span class="mf">0.9</span><span class="p">),</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>        <span class="n">ProposedEdge</span><span class="p">(</span><span class="n">source</span><span class="o">=</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="s2">&quot;C&quot;</span><span class="p">,</span> <span class="n">confidence</span><span class="o">=</span><span class="mf">0.85</span><span class="p">),</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>        <span class="n">ProposedEdge</span><span class="p">(</span><span class="n">source</span><span class="o">=</span><span class="s2">"A"</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">confidence</span><span class="o">=</span><span class="mf">0.9</span><span class="p">),</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>        <span class="n">ProposedEdge</span><span class="p">(</span><span class="n">source</span><span class="o">=</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="s2">"C"</span><span class="p">,</span> <span class="n">confidence</span><span class="o">=</span><span class="mf">0.85</span><span class="p">),</span>
 </span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="p">],</span>
-</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">variables</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;C&quot;</span><span class="p">],</span>
-</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">reasoning</span><span class="o">=</span><span class="s2">&quot;Based on temporal ordering and domain knowledge...&quot;</span><span class="p">,</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">variables</span><span class="o">=</span><span class="p">[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">],</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">reasoning</span><span class="o">=</span><span class="s2">"Based on temporal ordering and domain knowledge..."</span><span class="p">,</span>
 </span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>    <span class="n">metadata</span><span class="o">=</span><span class="kc">None</span>
 </span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="p">)</span>
 </span></code></pre></div>
@@ -3050,20 +3050,20 @@ with robust JSON extraction.</p>
 <p>Parse an LLM response string into a <code>GeneratedGraph</code> object.</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_knowledge.graph</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_graph_response</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">response_text</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;```json</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">response_text</span> <span class="o">=</span> <span class="s1">'''```json</span>
 </span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="s1">{</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="s1">    &quot;edges&quot;: [</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="s1">        {&quot;source&quot;: &quot;A&quot;, &quot;target&quot;: &quot;B&quot;, &quot;confidence&quot;: 0.9},</span>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="s1">        {&quot;source&quot;: &quot;B&quot;, &quot;target&quot;: &quot;C&quot;, &quot;confidence&quot;: 0.85}</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="s1">    "edges": [</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="s1">        {"source": "A", "target": "B", "confidence": 0.9},</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="s1">        {"source": "B", "target": "C", "confidence": 0.85}</span>
 </span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="s1">    ],</span>
-</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="s1">    &quot;reasoning&quot;: &quot;Based on causal principles...&quot;</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="s1">    "reasoning": "Based on causal principles..."</span>
 </span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="s1">}</span>
-</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="s1">```&#39;&#39;&#39;</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="s1">```'''</span>
 </span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
 </span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="n">graph</span> <span class="o">=</span> <span class="n">parse_graph_response</span><span class="p">(</span>
 </span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    <span class="n">response_text</span><span class="o">=</span><span class="n">response_text</span><span class="p">,</span>
-</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>    <span class="n">variables</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;C&quot;</span><span class="p">],</span>
-</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>    <span class="n">output_format</span><span class="o">=</span><span class="s2">&quot;edge_list&quot;</span>
+</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>    <span class="n">variables</span><span class="o">=</span><span class="p">[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">],</span>
+</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>    <span class="n">output_format</span><span class="o">=</span><span class="s2">"edge_list"</span>
 </span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="p">)</span>
 </span></code></pre></div>
 <p><strong>Parameters:</strong></p>
@@ -3078,26 +3078,26 @@ with robust JSON extraction.</p>
 <p>The module supports two response formats:</p>
 <h4 id="edge-list-format">Edge List Format<a class="headerlink" href="#edge-list-format" title="Permanent link">&para;</a></h4>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="nt">&quot;edges&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 </span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">        </span><span class="p">{</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">            </span><span class="nt">&quot;source&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;variable_a&quot;</span><span class="p">,</span>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">            </span><span class="nt">&quot;target&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;variable_b&quot;</span><span class="p">,</span>
-</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">            </span><span class="nt">&quot;confidence&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">0.9</span><span class="p">,</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">            </span><span class="nt">&quot;reasoning&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Optional per-edge reasoning&quot;</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">            </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"variable_a"</span><span class="p">,</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">            </span><span class="nt">"target"</span><span class="p">:</span><span class="w"> </span><span class="s2">"variable_b"</span><span class="p">,</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">            </span><span class="nt">"confidence"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.9</span><span class="p">,</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">            </span><span class="nt">"reasoning"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Optional per-edge reasoning"</span>
 </span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">        </span><span class="p">}</span>
 </span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">    </span><span class="p">],</span>
-</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">    </span><span class="nt">&quot;reasoning&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Overall graph reasoning&quot;</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">    </span><span class="nt">"reasoning"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Overall graph reasoning"</span>
 </span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="p">}</span>
 </span></code></pre></div>
 <h4 id="adjacency-matrix-format">Adjacency Matrix Format<a class="headerlink" href="#adjacency-matrix-format" title="Permanent link">&para;</a></h4>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="p">{</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="nt">&quot;variables&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;B&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;C&quot;</span><span class="p">],</span>
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="nt">&quot;adjacency_matrix&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="nt">"variables"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"A"</span><span class="p">,</span><span class="w"> </span><span class="s2">"B"</span><span class="p">,</span><span class="w"> </span><span class="s2">"C"</span><span class="p">],</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="nt">"adjacency_matrix"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 </span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">        </span><span class="p">[</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.9</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">],</span>
 </span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">        </span><span class="p">[</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.85</span><span class="p">],</span>
 </span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">        </span><span class="p">[</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">]</span>
 </span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="p">],</span>
-</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">    </span><span class="nt">&quot;reasoning&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Overall graph reasoning&quot;</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">    </span><span class="nt">"reasoning"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Overall graph reasoning"</span>
 </span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="p">}</span>
 </span></code></pre></div>
 <p>Values in the adjacency matrix represent confidence scores. A value at
@@ -3187,7 +3187,7 @@ that was previously importable from here is re-exported unchanged:</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3209,6 +3209,29 @@ that was previously importable from here is re-exported unchanged:</p>
 
 
     <div class="doc doc-contents ">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            ProposedEdge (causaliq_knowledge.graph.response.ProposedEdge)" href="#causaliq_knowledge.graph.response.ProposedEdge" id="mermaid-link-causaliq_knowledge.graph.response.ProposedEdge"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.graph.response.ProposedEdge">
+              flowchart TD
+              causaliq_knowledge.graph.response.ProposedEdge[ProposedEdge]
+
+              
+
+              click causaliq_knowledge.graph.response.ProposedEdge href "" "causaliq_knowledge.graph.response.ProposedEdge"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.graph.response.ProposedEdge');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>A proposed causal edge from LLM graph generation.</p>
@@ -3244,7 +3267,7 @@ with confidence score and optional reasoning.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.graph.response.ProposedEdge.reasoning">reasoning</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>)
+              (<code><span title="str">str</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Optional explanation for this specific edge.</p>
@@ -3270,6 +3293,33 @@ smoking -&gt; lung_cancer: 0.95</p>
 </blockquote>
 </details>
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#response-models">Response Models</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.graph.response.GeneratedGraph">GeneratedGraph</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3302,7 +3352,7 @@ smoking -&gt; lung_cancer: 0.95</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3361,22 +3411,23 @@ smoking -&gt; lung_cancer: 0.95</p>
 <a href="#causaliq_knowledge.graph.response.GenerationMetadata" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">GenerationMetadata</span><span class="p">(</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(provider)">provider</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;&quot;</span><span class="p">,</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(provider)">provider</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">""</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(timestamp)">timestamp</span></span><span class="p">:</span> <span class="n"><span title="datetime.datetime">datetime</span></span> <span class="o">=</span> <span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n"><span title="datetime.datetime.now">now</span></span><span class="p">(</span><span class="n"><span title="datetime.timezone.utc">utc</span></span><span class="p">))(),</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(llm_timestamp)">llm_timestamp</span></span><span class="p">:</span> <span class="n"><span title="datetime.datetime">datetime</span></span> <span class="o">=</span> <span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n"><span title="datetime.datetime.now">now</span></span><span class="p">(</span><span class="n"><span title="datetime.timezone.utc">utc</span></span><span class="p">))(),</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(llm_latency_ms)">llm_latency_ms</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(input_tokens)">input_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(output_tokens)">output_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(from_cache)">from_cache</span></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">=</span> <span class="n"><span title="list">list</span></span><span class="p">(),</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">=</span> <span class="n"><span title="list">list</span></span><span class="p">(),</span>
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">2000</span><span class="p">,</span>
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(finish_reason)">finish_reason</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;stop&quot;</span><span class="p">,</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(finish_reason)">finish_reason</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"stop"</span><span class="p">,</span>
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GenerationMetadata(llm_cost_usd)">llm_cost_usd</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
 
 
         <p>Metadata about a graph generation request.</p>
@@ -3450,7 +3501,7 @@ smoking -&gt; lung_cancer: 0.95</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.graph.response.GenerationMetadata.messages">messages</span></code></b>
-              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>)
+              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>The messages sent to the LLM.</p>
@@ -3493,6 +3544,33 @@ smoking -&gt; lung_cancer: 0.95</p>
           
 
 
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#response-models">Response Models</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.graph.response.GeneratedGraph">GeneratedGraph</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
+
+
 
 
 
@@ -3518,7 +3596,7 @@ smoking -&gt; lung_cancer: 0.95</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3587,7 +3665,7 @@ smoking -&gt; lung_cancer: 0.95</p>
 
 
 <a href="#causaliq_knowledge.graph.response.GenerationMetadata.to_dict" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_dict</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_dict</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3600,7 +3678,7 @@ all generation provenance information.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+              <code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
           –
           <div class="doc-md-description">
             <p>Dictionary with all metadata fields.</p>
@@ -3636,20 +3714,21 @@ all generation provenance information.</p>
 
 <a href="#causaliq_knowledge.graph.response.GeneratedGraph" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">GeneratedGraph</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(edges)">edges</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            ProposedEdge (causaliq_knowledge.graph.response_models.ProposedEdge)" href="#causaliq_knowledge.graph.response.ProposedEdge">ProposedEdge</a></span><span class="p">],</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(variables)">variables</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(reasoning)">reasoning</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;&quot;</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(metadata)">metadata</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            GenerationMetadata
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(edges)">edges</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            ProposedEdge (causaliq_knowledge.graph.response_models.ProposedEdge)" href="#causaliq_knowledge.graph.response.ProposedEdge">ProposedEdge</a></span><span class="p">],</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(variables)">variables</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(reasoning)">reasoning</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">""</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(metadata)">metadata</span></span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="            GenerationMetadata
 
 
   
       dataclass
-   (causaliq_knowledge.graph.response_models.GenerationMetadata)" href="#causaliq_knowledge.graph.response.GenerationMetadata">GenerationMetadata</a></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(raw_response)">raw_response</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+   (causaliq_knowledge.graph.response_models.GenerationMetadata)" href="#causaliq_knowledge.graph.response.GenerationMetadata">GenerationMetadata</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.graph.response.GeneratedGraph(raw_response)">raw_response</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
 
 
         <p>A complete causal graph generated by an LLM.</p>
@@ -3661,7 +3740,7 @@ including all proposed edges, metadata, and the LLM's reasoning.</p>
     <ul>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.graph.response.GeneratedGraph.edges">edges</span></code></b>
-              (<code><span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="            ProposedEdge (causaliq_knowledge.graph.response_models.ProposedEdge)" href="#causaliq_knowledge.graph.response.ProposedEdge">ProposedEdge</a>]</code>)
+              (<code><span title="list">list</span>[<a class="autorefs autorefs-internal" title="            ProposedEdge (causaliq_knowledge.graph.response_models.ProposedEdge)" href="#causaliq_knowledge.graph.response.ProposedEdge">ProposedEdge</a>]</code>)
           –
           <div class="doc-md-description">
             <p>List of proposed causal edges.</p>
@@ -3669,7 +3748,7 @@ including all proposed edges, metadata, and the LLM's reasoning.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.graph.response.GeneratedGraph.variables">variables</span></code></b>
-              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of variable names in the graph.</p>
@@ -3685,12 +3764,12 @@ including all proposed edges, metadata, and the LLM's reasoning.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.graph.response.GeneratedGraph.metadata">metadata</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="            GenerationMetadata
+              (<code><a class="autorefs autorefs-internal" title="            GenerationMetadata
 
 
   
       dataclass
-   (causaliq_knowledge.graph.response_models.GenerationMetadata)" href="#causaliq_knowledge.graph.response.GenerationMetadata">GenerationMetadata</a>]</code>)
+   (causaliq_knowledge.graph.response_models.GenerationMetadata)" href="#causaliq_knowledge.graph.response.GenerationMetadata">GenerationMetadata</a> | None</code>)
           –
           <div class="doc-md-description">
             <p>Generation metadata (model, timing, etc.).</p>
@@ -3698,7 +3777,7 @@ including all proposed edges, metadata, and the LLM's reasoning.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.graph.response.GeneratedGraph.raw_response">raw_response</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>)
+              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None</code>)
           –
           <div class="doc-md-description">
             <p>The original LLM response for debugging.</p>
@@ -3731,6 +3810,86 @@ Generated 2 edges</p>
 </blockquote>
 </details>
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../generator/#graph-generator">Graph Generator</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../generator/#causaliq_knowledge.graph.generator.GraphGenerator">GraphGenerator</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../generator/#causaliq_knowledge.graph.generator.GraphGenerator.generate_from_context">generate_from_context</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../generator/#causaliq_knowledge.graph.generator.GraphGenerator.generate_graph">generate_graph</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#response-models">Response Models</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response">parse_adjacency_matrix_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response">parse_edge_list_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.graph.response.parse_graph_response">parse_graph_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.graph.response_parsing.parse_graph_response">parse_graph_response</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3772,7 +3931,7 @@ Generated 2 edges</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3791,7 +3950,7 @@ Generated 2 edges</p>
 
 
 <a href="#causaliq_knowledge.graph.response.GeneratedGraph.filter_by_confidence" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">filter_by_confidence</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="threshold (causaliq_knowledge.graph.response.GeneratedGraph.filter_by_confidence(threshold))" href="#causaliq_knowledge.graph.response.GeneratedGraph.filter_by_confidence(threshold)">threshold</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s1">&#39;GeneratedGraph&#39;</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">filter_by_confidence</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="threshold (causaliq_knowledge.graph.response.GeneratedGraph.filter_by_confidence(threshold))" href="#causaliq_knowledge.graph.response.GeneratedGraph.filter_by_confidence(threshold)">threshold</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s1">'GeneratedGraph'</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3839,7 +3998,7 @@ Generated 2 edges</p>
 
 
 <a href="#causaliq_knowledge.graph.response.GeneratedGraph.get_adjacency_matrix" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_adjacency_matrix</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">]]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_adjacency_matrix</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">]]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3852,7 +4011,7 @@ confidence that variable i causes variable j.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="typing.List">List</span>[<span title="float">float</span>]]</code>
+              <code><span title="list">list</span>[<span title="list">list</span>[<span title="float">float</span>]]</code>
           –
           <div class="doc-md-description">
             <p>Square matrix of confidence scores.</p>
@@ -3874,7 +4033,7 @@ confidence that variable i causes variable j.</p>
 
 
 <a href="#causaliq_knowledge.graph.response.GeneratedGraph.get_edge_list" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_edge_list</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_edge_list</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3885,7 +4044,7 @@ confidence that variable i causes variable j.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <span title="float">float</span>]]</code>
+              <code><span title="list">list</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <span title="float">float</span>]]</code>
           –
           <div class="doc-md-description">
             <p>List of (source, target, confidence) tuples.</p>
@@ -3917,7 +4076,7 @@ confidence that variable i causes variable j.</p>
 
 <a href="#causaliq_knowledge.graph.response.parse_graph_response" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_graph_response</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response_text (causaliq_knowledge.graph.response.parse_graph_response(response_text))" href="#causaliq_knowledge.graph.response.parse_graph_response(response_text)">response_text</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response.parse_graph_response(variables))" href="#causaliq_knowledge.graph.response.parse_graph_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="output_format (causaliq_knowledge.graph.response.parse_graph_response(output_format))" href="#causaliq_knowledge.graph.response.parse_graph_response(output_format)">output_format</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;edge_list&quot;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response_text (causaliq_knowledge.graph.response.parse_graph_response(response_text))" href="#causaliq_knowledge.graph.response.parse_graph_response(response_text)">response_text</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response.parse_graph_response(variables))" href="#causaliq_knowledge.graph.response.parse_graph_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="output_format (causaliq_knowledge.graph.response.parse_graph_response(output_format))" href="#causaliq_knowledge.graph.response.parse_graph_response(output_format)">output_format</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"edge_list"</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            GeneratedGraph
 
 
@@ -3945,7 +4104,7 @@ according to the specified output format.</p>
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response.parse_graph_response(variables)" class="doc doc-heading doc-heading-parameter">              <b><code>variables</code></b>
-<a href="#causaliq_knowledge.graph.response.parse_graph_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_knowledge.graph.response.parse_graph_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of valid variable names.</p>
@@ -4066,7 +4225,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4086,7 +4245,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
 
 <a href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_edge_list_response</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response (causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response))" href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response)">response</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables))" href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response (causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response))" href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response)">response</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables))" href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            GeneratedGraph
 
 
@@ -4112,7 +4271,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
     <ul>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response)" class="doc doc-heading doc-heading-parameter">              <b><code>response</code></b>
-<a href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
+<a href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(response)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Parsed JSON response from the LLM.</p>
@@ -4120,7 +4279,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables)" class="doc doc-heading doc-heading-parameter">              <b><code>variables</code></b>
-<a href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_knowledge.graph.response_parsing.parse_edge_list_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of valid variable names for validation.</p>
@@ -4172,7 +4331,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
 
 <a href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_adjacency_matrix_response</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response (causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response))" href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response)">response</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="expected_variables (causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables))" href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables)">expected_variables</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response (causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response))" href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response)">response</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="expected_variables (causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables))" href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables)">expected_variables</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            GeneratedGraph
 
 
@@ -4200,7 +4359,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
     <ul>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response)" class="doc doc-heading doc-heading-parameter">              <b><code>response</code></b>
-<a href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
+<a href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(response)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Parsed JSON response from the LLM.</p>
@@ -4208,7 +4367,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables)" class="doc doc-heading doc-heading-parameter">              <b><code>expected_variables</code></b>
-<a href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_knowledge.graph.response_parsing.parse_adjacency_matrix_response(expected_variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of expected variable names for validation.</p>
@@ -4260,7 +4419,7 @@ The models themselves live in <code>causaliq_knowledge.graph.response_models</co
 
 <a href="#causaliq_knowledge.graph.response_parsing.parse_graph_response" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_graph_response</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response_text (causaliq_knowledge.graph.response_parsing.parse_graph_response(response_text))" href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(response_text)">response_text</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response_parsing.parse_graph_response(variables))" href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="output_format (causaliq_knowledge.graph.response_parsing.parse_graph_response(output_format))" href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(output_format)">output_format</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;edge_list&quot;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="response_text (causaliq_knowledge.graph.response_parsing.parse_graph_response(response_text))" href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(response_text)">response_text</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response_parsing.parse_graph_response(variables))" href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="output_format (causaliq_knowledge.graph.response_parsing.parse_graph_response(output_format))" href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(output_format)">output_format</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"edge_list"</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            GeneratedGraph
 
 
@@ -4288,7 +4447,7 @@ according to the specified output format.</p>
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response_parsing.parse_graph_response(variables)" class="doc doc-heading doc-heading-parameter">              <b><code>variables</code></b>
-<a href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_knowledge.graph.response_parsing.parse_graph_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of valid variable names.</p>
@@ -4349,7 +4508,7 @@ according to the specified output format.</p>
 
 
 <a href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response" class="headerlink" title="Permanent link">&para;</a></h2>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_pdg_response</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="response_text (causaliq_knowledge.graph.response_parsing.parse_pdg_response(response_text))" href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response(response_text)">response_text</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables))" href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="causaliq_core.graph.pdg.PDG">PDG</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_pdg_response</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="response_text (causaliq_knowledge.graph.response_parsing.parse_pdg_response(response_text))" href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response(response_text)">response_text</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="variables (causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables))" href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables)">variables</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="causaliq_core.graph.pdg.PDG">PDG</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4388,7 +4547,7 @@ EdgeProbabilities format:
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables)" class="doc doc-heading doc-heading-parameter">              <b><code>variables</code></b>
-<a href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_knowledge.graph.response_parsing.parse_pdg_response(variables)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of valid variable names.</p>
@@ -4535,10 +4694,10 @@ EdgeProbabilities format:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

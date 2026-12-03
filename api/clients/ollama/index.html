@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -3150,7 +3150,7 @@ httpx to communicate with a locally running Ollama server.</p>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="c1"># Or with custom config</span>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">config</span> <span class="o">=</span> <span class="n">OllamaConfig</span><span class="p">(</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">model</span><span class="o">=</span><span class="s2">&quot;llama3.1:8b&quot;</span><span class="p">,</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">model</span><span class="o">=</span><span class="s2">"llama3.1:8b"</span><span class="p">,</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">temperature</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="n">max_tokens</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="n">timeout</span><span class="o">=</span><span class="mf">120.0</span><span class="p">,</span>  <span class="c1"># Local inference can be slow</span>
@@ -3161,29 +3161,29 @@ httpx to communicate with a locally running Ollama server.</p>
 </span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="k">if</span> <span class="n">client</span><span class="o">.</span><span class="n">is_available</span><span class="p">():</span>
 </span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    <span class="c1"># Make a completion request</span>
 </span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    <span class="n">messages</span> <span class="o">=</span> <span class="p">[</span>
-</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>        <span class="p">{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;system&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="s2">&quot;You are a helpful assistant.&quot;</span><span class="p">},</span>
-</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>        <span class="p">{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="s2">&quot;What is 2+2?&quot;</span><span class="p">},</span>
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>        <span class="p">{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"system"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"You are a helpful assistant."</span><span class="p">},</span>
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>        <span class="p">{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"What is 2+2?"</span><span class="p">},</span>
 </span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>    <span class="p">]</span>
 </span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>    <span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">completion</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
 </span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">content</span><span class="p">)</span>
 </span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a><span class="k">else</span><span class="p">:</span>
-</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Ollama not running or model not installed&quot;</span><span class="p">)</span>
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Ollama not running or model not installed"</span><span class="p">)</span>
 </span></code></pre></div>
 <h2 id="using-with-llmknowledge-provider">Using with LLMKnowledge Provider<a class="headerlink" href="#using-with-llmknowledge-provider" title="Permanent link">&para;</a></h2>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_knowledge.llm</span><span class="w"> </span><span class="kn">import</span> <span class="n">LLMKnowledge</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1"># Use local Ollama for causal queries</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">provider</span> <span class="o">=</span> <span class="n">LLMKnowledge</span><span class="p">(</span><span class="n">models</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;ollama/llama3.2:1b&quot;</span><span class="p">])</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">result</span> <span class="o">=</span> <span class="n">provider</span><span class="o">.</span><span class="n">query_edge</span><span class="p">(</span><span class="s2">&quot;smoking&quot;</span><span class="p">,</span> <span class="s2">&quot;lung_cancer&quot;</span><span class="p">)</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Exists: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">exists</span><span class="si">}</span><span class="s2">, Confidence: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">confidence</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">provider</span> <span class="o">=</span> <span class="n">LLMKnowledge</span><span class="p">(</span><span class="n">models</span><span class="o">=</span><span class="p">[</span><span class="s2">"ollama/llama3.2:1b"</span><span class="p">])</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">result</span> <span class="o">=</span> <span class="n">provider</span><span class="o">.</span><span class="n">query_edge</span><span class="p">(</span><span class="s2">"smoking"</span><span class="p">,</span> <span class="s2">"lung_cancer"</span><span class="p">)</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Exists: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">exists</span><span class="si">}</span><span class="s2">, Confidence: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">confidence</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
 </span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="c1"># Mix local and cloud models for consensus</span>
 </span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="n">provider</span> <span class="o">=</span> <span class="n">LLMKnowledge</span><span class="p">(</span>
 </span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">models</span><span class="o">=</span><span class="p">[</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>        <span class="s2">&quot;ollama/llama3.2:1b&quot;</span><span class="p">,</span>
-</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="s2">&quot;groq/llama-3.1-8b-instant&quot;</span><span class="p">,</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>        <span class="s2">"ollama/llama3.2:1b"</span><span class="p">,</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="s2">"groq/llama-3.1-8b-instant"</span><span class="p">,</span>
 </span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    <span class="p">],</span>
-</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="n">consensus_strategy</span><span class="o">=</span><span class="s2">&quot;weighted_vote&quot;</span>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="n">consensus_strategy</span><span class="o">=</span><span class="s2">"weighted_vote"</span>
 </span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="p">)</span>
 </span></code></pre></div>
 <h2 id="ollamaconfig">OllamaConfig<a class="headerlink" href="#ollamaconfig" title="Permanent link">&para;</a></h2>
@@ -3203,16 +3203,54 @@ httpx to communicate with a locally running Ollama server.</p>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaConfig" class="headerlink" title="Permanent link">&para;</a></h3>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">OllamaConfig</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;llama3.2:1b&quot;</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"llama3.2:1b"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(timeout)">timeout</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">120.0</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(base_url)">base_url</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;http://localhost:11434&quot;</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaConfig(base_url)">base_url</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"http://localhost:11434"</span><span class="p">,</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            OllamaConfig
+
+
+  
+      dataclass
+   (causaliq_knowledge.llm.ollama_client.OllamaConfig)" href="#causaliq_knowledge.llm.ollama_client.OllamaConfig" id="mermaid-link-causaliq_knowledge.llm.ollama_client.OllamaConfig"></a>
+                  <a class="autorefs autorefs-internal" title="            LLMConfig
+
+
+  
+      dataclass
+   (causaliq_knowledge.llm.base_client.LLMConfig)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMConfig" id="mermaid-link-causaliq_knowledge.llm.base_client.LLMConfig"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.ollama_client.OllamaConfig">
+              flowchart TD
+              causaliq_knowledge.llm.ollama_client.OllamaConfig[OllamaConfig]
+              causaliq_knowledge.llm.base_client.LLMConfig[LLMConfig]
+
+                              causaliq_knowledge.llm.base_client.LLMConfig --> causaliq_knowledge.llm.ollama_client.OllamaConfig
+                
+
+
+              click causaliq_knowledge.llm.ollama_client.OllamaConfig href "" "causaliq_knowledge.llm.ollama_client.OllamaConfig"
+              click causaliq_knowledge.llm.base_client.LLMConfig href "" "causaliq_knowledge.llm.base_client.LLMConfig"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.ollama_client.OllamaConfig');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Configuration for Ollama API client.</p>
@@ -3285,7 +3323,7 @@ httpx to communicate with a locally running Ollama server.</p>
       class-attribute
       instance-attribute
    (causaliq_knowledge.llm.ollama_client.OllamaConfig.api_key)" href="#causaliq_knowledge.llm.ollama_client.OllamaConfig.api_key">api_key</a></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>)
+              (<code><span title="str">str</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Not used for Ollama (local server).</p>
@@ -3310,6 +3348,38 @@ httpx to communicate with a locally running Ollama server.</p>
           
 
 
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>LLM</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Vendor API Clients</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#ollama-client-api-reference">Ollama Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#ollamaclient">OllamaClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient">OllamaClient</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
 
 
 
@@ -3323,7 +3393,10 @@ httpx to communicate with a locally running Ollama server.</p>
 
 
 
-  <div class="doc doc-children">
+
+
+
+<div class="doc doc-children">
 
 
 
@@ -3345,7 +3418,7 @@ httpx to communicate with a locally running Ollama server.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaConfig.api_key" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">api_key</span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">api_key</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3369,7 +3442,7 @@ httpx to communicate with a locally running Ollama server.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaConfig.base_url" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">base_url</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">&#39;http://localhost:11434&#39;</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">base_url</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">'http://localhost:11434'</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3417,7 +3490,7 @@ httpx to communicate with a locally running Ollama server.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaConfig.model" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">model</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">&#39;llama3.2:1b&#39;</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">model</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">'llama3.2:1b'</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3496,15 +3569,43 @@ httpx to communicate with a locally running Ollama server.</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">OllamaClient</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="config (causaliq_knowledge.llm.ollama_client.OllamaClient(config))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient(config)">config</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            OllamaConfig
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">OllamaClient</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="config (causaliq_knowledge.llm.ollama_client.OllamaClient(config))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient(config)">config</a></span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="            OllamaConfig
 
 
   
       dataclass
-   (causaliq_knowledge.llm.ollama_client.OllamaConfig)" href="#causaliq_knowledge.llm.ollama_client.OllamaConfig">OllamaConfig</a></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
+   (causaliq_knowledge.llm.ollama_client.OllamaConfig)" href="#causaliq_knowledge.llm.ollama_client.OllamaConfig">OllamaConfig</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            OllamaClient (causaliq_knowledge.llm.ollama_client.OllamaClient)" href="#causaliq_knowledge.llm.ollama_client.OllamaClient" id="mermaid-link-causaliq_knowledge.llm.ollama_client.OllamaClient"></a>
+                  <a class="autorefs autorefs-internal" title="            BaseLLMClient (causaliq_knowledge.llm.base_client.BaseLLMClient)" href="../../base_client/#causaliq_knowledge.llm.base_client.BaseLLMClient" id="mermaid-link-causaliq_knowledge.llm.base_client.BaseLLMClient"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.ollama_client.OllamaClient">
+              flowchart TD
+              causaliq_knowledge.llm.ollama_client.OllamaClient[OllamaClient]
+              causaliq_knowledge.llm.base_client.BaseLLMClient[BaseLLMClient]
+
+                              causaliq_knowledge.llm.base_client.BaseLLMClient --> causaliq_knowledge.llm.ollama_client.OllamaClient
+                
+
+
+              click causaliq_knowledge.llm.ollama_client.OllamaClient href "" "causaliq_knowledge.llm.ollama_client.OllamaClient"
+              click causaliq_knowledge.llm.base_client.BaseLLMClient href "" "causaliq_knowledge.llm.base_client.BaseLLMClient"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.ollama_client.OllamaClient');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Local Ollama API client.</p>
@@ -3534,12 +3635,12 @@ print(response.content)</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.ollama_client.OllamaClient(config)" class="doc doc-heading doc-heading-parameter">              <b><code>config</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient(config)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="            OllamaConfig
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient(config)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><a class="autorefs autorefs-internal" title="            OllamaConfig
 
 
   
       dataclass
-   (causaliq_knowledge.llm.ollama_client.OllamaConfig)" href="#causaliq_knowledge.llm.ollama_client.OllamaConfig">OllamaConfig</a>]</code>, default:
+   (causaliq_knowledge.llm.ollama_client.OllamaConfig)" href="#causaliq_knowledge.llm.ollama_client.OllamaConfig">OllamaConfig</a> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -3688,7 +3789,7 @@ print(response.content)</p>
   
       property
    (causaliq_knowledge.llm.ollama_client.OllamaClient.cache)" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cache">cache</a></code></b>
-              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Return the configured cache, if any.</p>
@@ -3763,7 +3864,7 @@ print(response.content)</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3807,7 +3908,7 @@ print(response.content)</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cache" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3971,10 +4072,10 @@ print(response.content)</p>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_build_cache_key</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="temperature (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature)">temperature</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="max_tokens (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens)">max_tokens</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><a class="autorefs autorefs-internal" title="sample_index (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index)">sample_index</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="temperature (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature)">temperature</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="max_tokens (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens)">max_tokens</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><a class="autorefs autorefs-internal" title="sample_index (causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index)">sample_index</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
 </span></code></pre></div>
 
@@ -3989,7 +4090,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -3997,7 +4098,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature)" class="doc doc-heading doc-heading-parameter">              <b><code>temperature</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>, default:
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(temperature)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="float">float</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4007,7 +4108,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens)" class="doc doc-heading doc-heading-parameter">              <b><code>max_tokens</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>, default:
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(max_tokens)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="int">int</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4017,7 +4118,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index)" class="doc doc-heading doc-heading-parameter">              <b><code>sample_index</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>, default:
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_cache_key(sample_index)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="int">int</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4053,7 +4154,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._build_payload" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_build_payload</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._build_payload(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._build_payload(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_build_payload</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._build_payload(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._build_payload(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4074,12 +4175,12 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._cached_response" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_cached_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._cached_response(cache)">cache</span></span><span class="p">:</span> <span class="s1">&#39;TokenCache&#39;</span><span class="p">,</span> <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._cached_response(cache_key)">cache_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_cached_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._cached_response(cache)">cache</span></span><span class="p">:</span> <span class="s1">'TokenCache'</span><span class="p">,</span> <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._cached_response(cache_key)">cache_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
       dataclass
-   (causaliq_knowledge.llm.base_client.LLMResponse)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMResponse">LLMResponse</a></span><span class="p">]</span>
+   (causaliq_knowledge.llm.base_client.LLMResponse)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMResponse">LLMResponse</a></span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4100,7 +4201,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._parse_response" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_parse_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._parse_response(data)">data</span></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_parse_response</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._parse_response(data)">data</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4126,7 +4227,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._post_chat" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_post_chat</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._post_chat(payload)">payload</span></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_post_chat</span><span class="p">(</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._post_chat(payload)">payload</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4174,9 +4275,9 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_store_cached_entry</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(cache)">cache</span></span><span class="p">:</span> <span class="s2">&quot;TokenCache&quot;</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(cache)">cache</span></span><span class="p">:</span> <span class="s2">"TokenCache"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(cache_key)">cache_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(response)">response</span></span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
@@ -4185,8 +4286,8 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
    (causaliq_knowledge.llm.base_client.LLMResponse)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMResponse">LLMResponse</a></span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(request_id)">request_id</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(latency_ms)">latency_ms</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">],</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">],</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -4209,7 +4310,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient._timed_completion" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">_timed_completion</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._timed_completion(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._timed_completion(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._timed_completion(messages)">messages</span></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><span title="causaliq_knowledge.llm.ollama_client.OllamaClient._timed_completion(**kwargs)">kwargs</span></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
@@ -4236,7 +4337,7 @@ max_tokens. The hash is truncated to 16 hex characters (64 bits).</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4256,7 +4357,7 @@ makes the API call and caches the result.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4308,8 +4409,8 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">complete_json</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4326,7 +4427,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4348,7 +4449,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="tuple">tuple</span>[<span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <a class="autorefs autorefs-internal" title="            LLMResponse
+              <code><span title="tuple">tuple</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None, <a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4375,7 +4476,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.ollama_client.OllamaClient.completion(**kwargs))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.ollama_client.OllamaClient.completion(**kwargs))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -4392,7 +4493,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -4486,7 +4587,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.list_models" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4500,7 +4601,7 @@ has explicitly pulled/installed.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>List of model identifiers (e.g., ['llama3.2:1b', ...]).</p>
@@ -4534,7 +4635,7 @@ has explicitly pulled/installed.</p>
 
 
 <a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4546,7 +4647,7 @@ has explicitly pulled/installed.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache)" class="doc doc-heading doc-heading-parameter">              <b><code>cache</code></b>
-<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+<a href="#causaliq_knowledge.llm.ollama_client.OllamaClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>TokenCache instance for caching, or None to disable.</p>
@@ -4736,10 +4837,10 @@ has explicitly pulled/installed.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

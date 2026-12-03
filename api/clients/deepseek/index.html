@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2713,10 +2713,10 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">&para;</a></h2>
 <p>The client requires a <code>DEEPSEEK_API_KEY</code> environment variable:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># Linux/macOS</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">export</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-api-key&quot;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">export</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span><span class="s2">"your-api-key"</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1"># Windows PowerShell</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nv">$env</span>:DEEPSEEK_API_KEY<span class="o">=</span><span class="s2">&quot;your-api-key&quot;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nv">$env</span>:DEEPSEEK_API_KEY<span class="o">=</span><span class="s2">"your-api-key"</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="c1"># Windows cmd</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nb">set</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span>your-api-key
@@ -2731,7 +2731,7 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="c1"># Or with custom config</span>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">config</span> <span class="o">=</span> <span class="n">DeepSeekConfig</span><span class="p">(</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">model</span><span class="o">=</span><span class="s2">&quot;deepseek-chat&quot;</span><span class="p">,</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">model</span><span class="o">=</span><span class="s2">"deepseek-chat"</span><span class="p">,</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">temperature</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="n">max_tokens</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="n">timeout</span><span class="o">=</span><span class="mf">30.0</span><span class="p">,</span>
@@ -2739,7 +2739,7 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">client</span> <span class="o">=</span> <span class="n">DeepSeekClient</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="c1"># Make a completion request</span>
-</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="s2">&quot;What is 2 + 2?&quot;</span><span class="p">}]</span>
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"What is 2 + 2?"</span><span class="p">}]</span>
 </span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">completion</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
 </span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">content</span><span class="p">)</span>
 </span></code></pre></div>
@@ -2757,16 +2757,16 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 <div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_knowledge.llm</span><span class="w"> </span><span class="kn">import</span> <span class="n">LLMKnowledge</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1"># Single model</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">provider</span> <span class="o">=</span> <span class="n">LLMKnowledge</span><span class="p">(</span><span class="n">models</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;deepseek/deepseek-chat&quot;</span><span class="p">])</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">result</span> <span class="o">=</span> <span class="n">provider</span><span class="o">.</span><span class="n">query_edge</span><span class="p">(</span><span class="s2">&quot;smoking&quot;</span><span class="p">,</span> <span class="s2">&quot;lung_cancer&quot;</span><span class="p">)</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">provider</span> <span class="o">=</span> <span class="n">LLMKnowledge</span><span class="p">(</span><span class="n">models</span><span class="o">=</span><span class="p">[</span><span class="s2">"deepseek/deepseek-chat"</span><span class="p">])</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">result</span> <span class="o">=</span> <span class="n">provider</span><span class="o">.</span><span class="n">query_edge</span><span class="p">(</span><span class="s2">"smoking"</span><span class="p">,</span> <span class="s2">"lung_cancer"</span><span class="p">)</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>
 </span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="c1"># Multi-model consensus</span>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="n">provider</span> <span class="o">=</span> <span class="n">LLMKnowledge</span><span class="p">(</span>
 </span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">models</span><span class="o">=</span><span class="p">[</span>
-</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>        <span class="s2">&quot;deepseek/deepseek-chat&quot;</span><span class="p">,</span>
-</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>        <span class="s2">&quot;groq/llama-3.1-8b-instant&quot;</span><span class="p">,</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>        <span class="s2">"deepseek/deepseek-chat"</span><span class="p">,</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>        <span class="s2">"groq/llama-3.1-8b-instant"</span><span class="p">,</span>
 </span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>    <span class="p">],</span>
-</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>    <span class="n">consensus_strategy</span><span class="o">=</span><span class="s2">&quot;weighted_vote&quot;</span><span class="p">,</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>    <span class="n">consensus_strategy</span><span class="o">=</span><span class="s2">"weighted_vote"</span><span class="p">,</span>
 </span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="p">)</span>
 </span></code></pre></div>
 <h2 id="available-models">Available Models<a class="headerlink" href="#available-models" title="Permanent link">&para;</a></h2>
@@ -2832,15 +2832,58 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekConfig" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">DeepSeekConfig</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;deepseek-chat&quot;</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(model)">model</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"deepseek-chat"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(timeout)">timeout</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">30.0</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            DeepSeekConfig
+
+
+  
+      dataclass
+   (causaliq_knowledge.llm.deepseek_client.DeepSeekConfig)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekConfig" id="mermaid-link-causaliq_knowledge.llm.deepseek_client.DeepSeekConfig"></a>
+                  <span title="causaliq_knowledge.llm.openai_compat_client.OpenAICompatConfig"></span>
+                  <a class="autorefs autorefs-internal" title="            LLMConfig
+
+
+  
+      dataclass
+   (causaliq_knowledge.llm.base_client.LLMConfig)" href="../../base_client/#causaliq_knowledge.llm.base_client.LLMConfig" id="mermaid-link-causaliq_knowledge.llm.base_client.LLMConfig"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.deepseek_client.DeepSeekConfig">
+              flowchart TD
+              causaliq_knowledge.llm.deepseek_client.DeepSeekConfig[DeepSeekConfig]
+              causaliq_knowledge.llm.openai_compat_client.OpenAICompatConfig[OpenAICompatConfig]
+              causaliq_knowledge.llm.base_client.LLMConfig[LLMConfig]
+
+                              causaliq_knowledge.llm.openai_compat_client.OpenAICompatConfig --> causaliq_knowledge.llm.deepseek_client.DeepSeekConfig
+                                causaliq_knowledge.llm.base_client.LLMConfig --> causaliq_knowledge.llm.openai_compat_client.OpenAICompatConfig
+                
+
+
+
+              click causaliq_knowledge.llm.deepseek_client.DeepSeekConfig href "" "causaliq_knowledge.llm.deepseek_client.DeepSeekConfig"
+              click causaliq_knowledge.llm.openai_compat_client.OpenAICompatConfig href "" "causaliq_knowledge.llm.openai_compat_client.OpenAICompatConfig"
+              click causaliq_knowledge.llm.base_client.LLMConfig href "" "causaliq_knowledge.llm.base_client.LLMConfig"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.deepseek_client.DeepSeekConfig');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Configuration for DeepSeek API client.</p>
@@ -2883,7 +2926,7 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.llm.deepseek_client.DeepSeekConfig.api_key">api_key</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>)
+              (<code><span title="str">str</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>DeepSeek API key (falls back to DEEPSEEK_API_KEY env var).</p>
@@ -2892,6 +2935,37 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
     </ul>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>LLM</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Vendor API Clients</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#deepseek-client">DeepSeek Client</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient">DeepSeekClient</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -2919,7 +2993,7 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -2968,15 +3042,48 @@ Their API is <strong>OpenAI-compatible</strong>, making integration straightforw
 
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient" class="headerlink" title="Permanent link">&para;</a></h2>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">DeepSeekClient</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="config (causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config)">config</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            DeepSeekConfig
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">DeepSeekClient</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="config (causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config)">config</a></span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="            DeepSeekConfig
 
 
   
       dataclass
-   (causaliq_knowledge.llm.deepseek_client.DeepSeekConfig)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekConfig">DeepSeekConfig</a></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
+   (causaliq_knowledge.llm.deepseek_client.DeepSeekConfig)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekConfig">DeepSeekConfig</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            DeepSeekClient (causaliq_knowledge.llm.deepseek_client.DeepSeekClient)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient" id="mermaid-link-causaliq_knowledge.llm.deepseek_client.DeepSeekClient"></a>
+                  <span title="causaliq_knowledge.llm.openai_compat_client.OpenAICompatClient"></span>
+                  <a class="autorefs autorefs-internal" title="            BaseLLMClient (causaliq_knowledge.llm.base_client.BaseLLMClient)" href="../../base_client/#causaliq_knowledge.llm.base_client.BaseLLMClient" id="mermaid-link-causaliq_knowledge.llm.base_client.BaseLLMClient"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.deepseek_client.DeepSeekClient">
+              flowchart TD
+              causaliq_knowledge.llm.deepseek_client.DeepSeekClient[DeepSeekClient]
+              causaliq_knowledge.llm.openai_compat_client.OpenAICompatClient[OpenAICompatClient]
+              causaliq_knowledge.llm.base_client.BaseLLMClient[BaseLLMClient]
+
+                              causaliq_knowledge.llm.openai_compat_client.OpenAICompatClient --> causaliq_knowledge.llm.deepseek_client.DeepSeekClient
+                                causaliq_knowledge.llm.base_client.BaseLLMClient --> causaliq_knowledge.llm.openai_compat_client.OpenAICompatClient
+                
+
+
+
+              click causaliq_knowledge.llm.deepseek_client.DeepSeekClient href "" "causaliq_knowledge.llm.deepseek_client.DeepSeekClient"
+              click causaliq_knowledge.llm.openai_compat_client.OpenAICompatClient href "" "causaliq_knowledge.llm.openai_compat_client.OpenAICompatClient"
+              click causaliq_knowledge.llm.base_client.BaseLLMClient href "" "causaliq_knowledge.llm.base_client.BaseLLMClient"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.deepseek_client.DeepSeekClient');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Direct DeepSeek API client.</p>
@@ -3012,12 +3119,12 @@ print(response.content)</p>
     <ul>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config)" class="doc doc-heading doc-heading-parameter">              <b><code>config</code></b>
-<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="            DeepSeekConfig
+<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient(config)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><a class="autorefs autorefs-internal" title="            DeepSeekConfig
 
 
   
       dataclass
-   (causaliq_knowledge.llm.deepseek_client.DeepSeekConfig)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekConfig">DeepSeekConfig</a>]</code>, default:
+   (causaliq_knowledge.llm.deepseek_client.DeepSeekConfig)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekConfig">DeepSeekConfig</a> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -3098,7 +3205,7 @@ print(response.content)</p>
   
       property
    (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cache)" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cache">cache</a></code></b>
-              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Return the configured cache, if any.</p>
@@ -3161,7 +3268,7 @@ print(response.content)</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3182,7 +3289,7 @@ print(response.content)</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cache" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3317,7 +3424,7 @@ print(response.content)</p>
 
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3337,7 +3444,7 @@ makes the API call and caches the result.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -3389,8 +3496,8 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json" class="headerlink" title="Permanent link">&para;</a></h3>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">complete_json</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3407,7 +3514,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -3429,7 +3536,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="tuple">tuple</span>[<span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <a class="autorefs autorefs-internal" title="            LLMResponse
+              <code><span title="tuple">tuple</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None, <a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3456,7 +3563,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(**kwargs))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(**kwargs))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3473,7 +3580,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -3567,7 +3674,7 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.list_models" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3580,7 +3687,7 @@ API key, then filters using _filter_models().</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>List of model identifiers.</p>
@@ -3614,7 +3721,7 @@ API key, then filters using _filter_models().</p>
 
 
 <a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3626,7 +3733,7 @@ API key, then filters using _filter_models().</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache)" class="doc doc-heading doc-heading-parameter">              <b><code>cache</code></b>
-<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+<a href="#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>TokenCache instance for caching, or None to disable.</p>
@@ -3759,10 +3866,10 @@ API key, then filters using _filter_models().</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

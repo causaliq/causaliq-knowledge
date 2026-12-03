@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2751,7 +2751,7 @@ making it easy to swap providers or add new ones.</p>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1"># All clients share the same interface</span>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="k">def</span><span class="w"> </span><span class="nf">query_llm</span><span class="p">(</span><span class="n">client</span><span class="p">:</span> <span class="n">BaseLLMClient</span><span class="p">,</span> <span class="n">prompt</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="n">prompt</span><span class="p">}]</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="n">prompt</span><span class="p">}]</span>
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">completion</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
 </span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="k">return</span> <span class="n">response</span><span class="o">.</span><span class="n">content</span>
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
@@ -2759,8 +2759,8 @@ making it easy to swap providers or add new ones.</p>
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="n">groq</span> <span class="o">=</span> <span class="n">GroqClient</span><span class="p">()</span>
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="n">gemini</span> <span class="o">=</span> <span class="n">GeminiClient</span><span class="p">()</span>
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="n">result1</span> <span class="o">=</span> <span class="n">query_llm</span><span class="p">(</span><span class="n">groq</span><span class="p">,</span> <span class="s2">&quot;What is 2+2?&quot;</span><span class="p">)</span>
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="n">result2</span> <span class="o">=</span> <span class="n">query_llm</span><span class="p">(</span><span class="n">gemini</span><span class="p">,</span> <span class="s2">&quot;What is 2+2?&quot;</span><span class="p">)</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="n">result1</span> <span class="o">=</span> <span class="n">query_llm</span><span class="p">(</span><span class="n">groq</span><span class="p">,</span> <span class="s2">"What is 2+2?"</span><span class="p">)</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="n">result2</span> <span class="o">=</span> <span class="n">query_llm</span><span class="p">(</span><span class="n">gemini</span><span class="p">,</span> <span class="s2">"What is 2+2?"</span><span class="p">)</span>
 </span></code></pre></div>
 <h3 id="caching-llm-responses">Caching LLM Responses<a class="headerlink" href="#caching-llm-responses" title="Permanent link">&para;</a></h3>
 <p>Enable caching to avoid redundant API calls:</p>
@@ -2768,11 +2768,11 @@ making it easy to swap providers or add new ones.</p>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_knowledge.llm</span><span class="w"> </span><span class="kn">import</span> <span class="n">GroqClient</span><span class="p">,</span> <span class="n">LLMConfig</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># Create a persistent cache</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="k">with</span> <span class="n">TokenCache</span><span class="p">(</span><span class="s2">&quot;llm_cache.db&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">cache</span><span class="p">:</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">client</span> <span class="o">=</span> <span class="n">GroqClient</span><span class="p">(</span><span class="n">LLMConfig</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="s2">&quot;llama-3.1-8b-instant&quot;</span><span class="p">))</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="k">with</span> <span class="n">TokenCache</span><span class="p">(</span><span class="s2">"llm_cache.db"</span><span class="p">)</span> <span class="k">as</span> <span class="n">cache</span><span class="p">:</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">client</span> <span class="o">=</span> <span class="n">GroqClient</span><span class="p">(</span><span class="n">LLMConfig</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="s2">"llama-3.1-8b-instant"</span><span class="p">))</span>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">client</span><span class="o">.</span><span class="n">set_cache</span><span class="p">(</span><span class="n">cache</span><span class="p">)</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;role&quot;</span><span class="p">:</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;content&quot;</span><span class="p">:</span> <span class="s2">&quot;What is Python?&quot;</span><span class="p">}]</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"What is Python?"</span><span class="p">}]</span>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="c1"># First call - hits API, stores in cache</span>
 </span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="n">response1</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">cached_completion</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
@@ -2806,13 +2806,13 @@ enabling performance analysis across providers and models.</p>
 </span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>
 </span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    @property
 </span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    def provider_name(self) -&gt; str:
-</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>        return &quot;my_provider&quot;
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>        return "my_provider"
 </span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>
 </span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>    def completion(self, messages, **kwargs) -&gt; LLMResponse:
 </span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>        # Implement API call here
 </span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>        ...
 </span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>        return LLMResponse(
-</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>            content=&quot;response text&quot;,
+</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>            content="response text",
 </span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>            model=self.config.model,
 </span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a>            input_tokens=10,
 </span><span id="__span-2-24"><a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a>            output_tokens=20,
@@ -2843,11 +2843,12 @@ enabling performance analysis across providers and models.</p>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMConfig(temperature)">temperature</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMConfig(max_tokens)">max_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">500</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMConfig(timeout)">timeout</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">30.0</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMConfig(api_key)">api_key</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
 
 
         <p>Base configuration for all LLM clients.</p>
@@ -2892,7 +2893,7 @@ additional options.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.llm.base_client.LLMConfig.api_key">api_key</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>)
+              (<code><span title="str">str</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>API key for authentication (optional, can use env var).</p>
@@ -2903,6 +2904,30 @@ additional options.</p>
           
 
 
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>LLM</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#llm-client-base-interface">LLM Client Base Interface</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient">BaseLLMClient</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
 
 
 
@@ -2916,7 +2941,10 @@ additional options.</p>
 
 
 
-  <div class="doc doc-children">
+
+
+
+<div class="doc doc-children">
 
 
 
@@ -2955,14 +2983,15 @@ additional options.</p>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(input_tokens)">input_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(output_tokens)">output_tokens</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(cost)">cost</span></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(finish_reason)">finish_reason</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">&quot;stop&quot;</span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(raw_response)">raw_response</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(llm_timestamp)">llm_timestamp</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="datetime.datetime">datetime</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(llm_latency_ms)">llm_latency_ms</span></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(finish_reason)">finish_reason</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s2">"stop"</span><span class="p">,</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(raw_response)">raw_response</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(llm_timestamp)">llm_timestamp</span></span><span class="p">:</span> <span class="n"><span title="datetime.datetime">datetime</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n"><span title="causaliq_knowledge.llm.base_client.LLMResponse(llm_latency_ms)">llm_latency_ms</span></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
 
 
         <p>Standard response from any LLM client.</p>
@@ -3022,7 +3051,7 @@ abstracting away provider-specific response structures.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.llm.base_client.LLMResponse.raw_response">raw_response</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>)
+              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None</code>)
           –
           <div class="doc-md-description">
             <p>The original provider-specific response (for debugging).</p>
@@ -3030,7 +3059,7 @@ abstracting away provider-specific response structures.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.llm.base_client.LLMResponse.llm_timestamp">llm_timestamp</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="datetime.datetime">datetime</span>]</code>)
+              (<code><span title="datetime.datetime">datetime</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Original LLM response timestamp (from cache or current).</p>
@@ -3038,7 +3067,7 @@ abstracting away provider-specific response structures.</p>
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_knowledge.llm.base_client.LLMResponse.llm_latency_ms">llm_latency_ms</span></code></b>
-              (<code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>)
+              (<code><span title="int">int</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Original LLM response latency (from cache or current).</p>
@@ -3047,6 +3076,512 @@ abstracting away provider-specific response structures.</p>
     </ul>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>LLM</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#llm-client-base-interface">LLM Client Base Interface</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient">BaseLLMClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>Vendor API Clients</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/anthropic/#anthropic-client-api-reference">Anthropic Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/anthropic/#anthropicclient">AnthropicClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient">AnthropicClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient._cached_response">_cached_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient._parse_response">_parse_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient._timed_completion">_timed_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/deepseek/#deepseek-client">DeepSeek Client</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/deepseek/#causaliq_knowledge.llm.deepseek_client.DeepSeekClient">DeepSeekClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/deepseek/#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/deepseek/#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/deepseek/#causaliq_knowledge.llm.deepseek_client.DeepSeekClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/gemini/#gemini-client-api-reference">Gemini Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/gemini/#geminiclient">GeminiClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient">GeminiClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient._cached_response">_cached_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient._parse_response">_parse_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient._timed_completion">_timed_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/groq/#groq-client-api-reference">Groq Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/groq/#groqclient">GroqClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient">GroqClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient._cached_response">_cached_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient._parse_response">_parse_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient._timed_completion">_timed_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/mistral/#mistral-client">Mistral Client</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/mistral/#causaliq_knowledge.llm.mistral_client.MistralClient">MistralClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/mistral/#causaliq_knowledge.llm.mistral_client.MistralClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/mistral/#causaliq_knowledge.llm.mistral_client.MistralClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/mistral/#causaliq_knowledge.llm.mistral_client.MistralClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/ollama/#ollama-client-api-reference">Ollama Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/ollama/#ollamaclient">OllamaClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient">OllamaClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient._cached_response">_cached_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient._parse_response">_parse_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient._post_chat">_post_chat</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient._timed_completion">_timed_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/openai/#openai-client-api-reference">OpenAI Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/openai/#openaiclient">OpenAIClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient">OpenAIClient</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient._cached_response">_cached_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient._parse_response">_parse_response</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient._timed_completion">_timed_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient.cached_completion">cached_completion</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient.complete_json">complete_json</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient.completion">completion</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>LLM</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Vendor API Clients</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/anthropic/#anthropic-client-api-reference">Anthropic Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/anthropic/#anthropicclient">AnthropicClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient">AnthropicClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/anthropic/#causaliq_knowledge.llm.anthropic_client.AnthropicClient._store_cached_entry">_store_cached_entry</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/gemini/#gemini-client-api-reference">Gemini Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/gemini/#geminiclient">GeminiClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient">GeminiClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/gemini/#causaliq_knowledge.llm.gemini_client.GeminiClient._store_cached_entry">_store_cached_entry</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/groq/#groq-client-api-reference">Groq Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/groq/#groqclient">GroqClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient">GroqClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/groq/#causaliq_knowledge.llm.groq_client.GroqClient._store_cached_entry">_store_cached_entry</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/ollama/#ollama-client-api-reference">Ollama Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/ollama/#ollamaclient">OllamaClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient">OllamaClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/ollama/#causaliq_knowledge.llm.ollama_client.OllamaClient._store_cached_entry">_store_cached_entry</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/openai/#openai-client-api-reference">OpenAI Client API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/openai/#openaiclient">OpenAIClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient">OpenAIClient</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../clients/openai/#causaliq_knowledge.llm.openai_client.OpenAIClient._store_cached_entry">_store_cached_entry</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3074,7 +3609,7 @@ abstracting away provider-specific response structures.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3093,7 +3628,7 @@ abstracting away provider-specific response structures.</p>
 
 
 <a href="#causaliq_knowledge.llm.base_client.LLMResponse.parse_json" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_json</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parse_json</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3106,7 +3641,7 @@ handles those cases and attempts to extract valid JSON.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
+              <code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None</code>
           –
           <div class="doc-md-description">
             <p>Parsed JSON as dict, or None if parsing fails.</p>
@@ -3147,6 +3682,29 @@ handles those cases and attempts to extract valid JSON.</p>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            BaseLLMClient (causaliq_knowledge.llm.base_client.BaseLLMClient)" href="#causaliq_knowledge.llm.base_client.BaseLLMClient" id="mermaid-link-causaliq_knowledge.llm.base_client.BaseLLMClient"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_knowledge.llm.base_client.BaseLLMClient">
+              flowchart TD
+              causaliq_knowledge.llm.base_client.BaseLLMClient[BaseLLMClient]
+
+              
+
+              click causaliq_knowledge.llm.base_client.BaseLLMClient href "" "causaliq_knowledge.llm.base_client.BaseLLMClient"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_knowledge.llm.base_client.BaseLLMClient');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Abstract base class for LLM clients.</p>
@@ -3282,7 +3840,7 @@ print(response.content)</p>
   
       property
    (causaliq_knowledge.llm.base_client.BaseLLMClient.cache)" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cache">cache</a></code></b>
-              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>Return the configured cache, if any.</p>
@@ -3347,7 +3905,7 @@ print(response.content)</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3368,7 +3926,7 @@ print(response.content)</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cache" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">cache</span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3529,7 +4087,7 @@ print(response.content)</p>
 
 
 <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cached_completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(**kwargs))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3549,7 +4107,7 @@ makes the API call and caches the result.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.cached_completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -3601,8 +4159,8 @@ exports. Note: request_id is NOT part of the cache key.</p>
 
 <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json" class="headerlink" title="Permanent link">&para;</a></h3>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">complete_json</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(**kwargs))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3621,7 +4179,7 @@ the response content as JSON.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.complete_json(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.</p>
@@ -3643,7 +4201,7 @@ the response content as JSON.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="tuple">tuple</span>[<span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <a class="autorefs autorefs-internal" title="            LLMResponse
+              <code><span title="tuple">tuple</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None, <a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3674,7 +4232,7 @@ the response content as JSON.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.base_client.BaseLLMClient.completion(**kwargs))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">completion</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="messages (causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages)">messages</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="o">**</span><span class="n"><a class="autorefs autorefs-internal" title="**kwargs (causaliq_knowledge.llm.base_client.BaseLLMClient.completion(**kwargs))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion(**kwargs)">kwargs</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="            LLMResponse
 
 
   
@@ -3693,7 +4251,7 @@ and returns a standardized response.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages)" class="doc doc-heading doc-heading-parameter">              <b><code>messages</code></b>
-<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.completion(messages)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="list">list</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>List of message dicts with "role" and "content" keys.
@@ -3800,7 +4358,7 @@ that override the config defaults.</p>
   </span>
 
 <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.list_models" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_models</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3814,7 +4372,7 @@ by the user's subscription/access level.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>List of model identifiers available for use.</p>
@@ -3848,7 +4406,7 @@ by the user's subscription/access level.</p>
 
 
 <a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="s1">&#39;TokenCache&#39;</span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">set_cache</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="cache (causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache)">cache</a></span><span class="p">:</span> <span class="n"><span title="causaliq_core.cache.TokenCache">TokenCache</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="use_cache (causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(use_cache))" href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(use_cache)">use_cache</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3860,7 +4418,7 @@ by the user's subscription/access level.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h4 id="causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache)" class="doc doc-heading doc-heading-parameter">              <b><code>cache</code></b>
-<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="typing.Optional">Optional</span>[&#39;TokenCache&#39;]</code>)
+<a href="#causaliq_knowledge.llm.base_client.BaseLLMClient.set_cache(cache)" class="headerlink" title="Permanent link">&para;</a></h4>              (<code><span title="causaliq_core.cache.TokenCache">TokenCache</span> | None</code>)
           –
           <div class="doc-md-description">
             <p>TokenCache instance for caching, or None to disable.</p>
@@ -3993,10 +4551,10 @@ by the user's subscription/access level.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

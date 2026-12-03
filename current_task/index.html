@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1968,17 +1968,6 @@ ensure coding policies are adhered to, in particular that
 <li><code>mypy src/</code></li>
 <li><code>python scripts/check_code_rules.py --strict src/causaliq_knowledge</code></li>
 </ul>
-<h1 id="commit-scope">Commit  Scope<a class="headerlink" href="#commit-scope" title="Permanent link">&para;</a></h1>
-<p>1   refactor(graph): split response models from parsing response.py + 2 new src modules + 3 test modules + response.md
-2   refactor(graph): decompose prompt variable formatting   prompts.py (_format_variable_details, build)
-3   refactor(graph): dispatch LLM client creation and share query helpers   generator.py (_create_client, _execute_query, _execute_pdg_query)
-4   refactor(graph): extract cache metadata parsing cache.py + new cache_metadata.py
-5   refactor(llm): decompose base client cache path base_client.py, cache.py
-6   refactor(llm): decompose vendor completion and model listing    anthropic/gemini/groq/ollama/openai_compat_client.py
-7   refactor(cli): decompose cache management commands  cli/cache.py + new cli/cache_helpers.py
-8   refactor(cli): decompose generate and list-models commands  cli/generate.py, new cli/generate_output.py, cli/models.py
-9   refactor(action): decompose graph generation execution  action.py
-10  docs(ci): correct code-rules gate path (optional)   docs/current_task.md (src/causaliq_core → src/causaliq_knowledge); optionally flip scripts/check_ci.ps1 to --strict</p>
 
 
 
@@ -2081,10 +2070,10 @@ ensure coding policies are adhered to, in particular that
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
