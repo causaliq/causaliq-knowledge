@@ -499,7 +499,13 @@ class KnowledgeActionProvider(CausalIQActionProvider):
             },
         ]
 
-        return ("success", metadata, objects)
+        result_fields, volatile = _split_volatile(metadata)
+        action_metadata: dict[str, Any] = {
+            "parameters": {},
+            "result": result_fields,
+            "volatile": volatile,
+        }
+        return ("success", action_metadata, objects)
 
     def _map_result_names(
         self,
@@ -614,6 +620,46 @@ class KnowledgeActionProvider(CausalIQActionProvider):
             f"Provider '{self.name}' does not support deserialisation. "
             f"PDG decompression is handled by causaliq-core."
         )
+
+
+_VOLATILE_RESULT_KEYS = frozenset(
+    {"timestamp", "llm_timestamp", "cached", "from_cache"}
+)
+"""Result fields that record how a call happened, not what it produced.
+
+The request time, the original response's time, and whether the response
+came from the response cache all vary between two runs that produce the
+same graph from the same tokens. ``from_cache`` is inferred from a latency
+threshold in the generator, so it is doubly an execution measurement.
+Declaring them volatile keeps a compare run from reporting them as
+differences.
+
+``llm_latency_ms`` deliberately stays a result: the recorded latency is
+the *original* call's, which a cached response preserves, and the paper's
+request table aggregates it as data.
+"""
+
+
+def _split_volatile(
+    metadata: dict[str, Any],
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Split execution measurements out of an action's result fields.
+
+    Args:
+        metadata: Flat result fields recorded by the action.
+
+    Returns:
+        The result fields, then the volatile fields, each a new mapping.
+    """
+    volatile = {
+        key: metadata[key] for key in _VOLATILE_RESULT_KEYS if key in metadata
+    }
+    result = {
+        key: value
+        for key, value in metadata.items()
+        if key not in _VOLATILE_RESULT_KEYS
+    }
+    return result, volatile
 
 
 # Export as ActionProvider for auto-discovery by causaliq-workflow

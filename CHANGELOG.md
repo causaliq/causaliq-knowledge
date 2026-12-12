@@ -13,6 +13,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **`generate_graph` declares its execution measurements volatile** - the
+  action now returns the explicit `parameters` / `result` / `volatile`
+  mapping instead of a flat mapping the framework placed in `result`, and
+  the request time (`timestamp`), the original response's time
+  (`llm_timestamp`) and the two cache flags (`cached`, `from_cache`) sit
+  in `volatile`. They record how the call happened rather than what the
+  graph is: a response served from the response cache keeps the original
+  call's figures, and `from_cache` is inferred from a 50 ms latency
+  threshold, so two runs that produce the same graph still report
+  different values. A compare run ignores them. `llm_latency_ms` stays a
+  result, because the recorded latency is the original call's and the
+  request table aggregates it as data
 - **Dependency minimums** - require `causaliq-core>=0.8.0.dev8` and
   `causaliq-workflow>=0.6.0.dev9` for the standardised version 2 metadata
   envelope (`parameters`, `started` and `elapsed`)

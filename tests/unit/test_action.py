@@ -17,6 +17,7 @@ from causaliq_knowledge.action import (
     SUPPORTED_ACTIONS,
     ActionProvider,
     KnowledgeActionProvider,
+    _split_volatile,
 )
 
 
@@ -271,9 +272,10 @@ def test_run_execute_mode(tmp_path: Path) -> None:
         )
 
     assert status == "success"
-    assert metadata["edge_count"] == 1
-    assert metadata["variable_count"] == 2
-    assert metadata["model_used"] == "groq/llama-3.1-8b-instant"
+    result = metadata["result"]
+    assert result["edge_count"] == 1
+    assert result["variable_count"] == 2
+    assert result["model_used"] == "groq/llama-3.1-8b-instant"
     assert len(objects) == 1
     # Check PDG object returned as GraphML string
     pdg_obj = next(o for o in objects if o["type"] == "pdg")
@@ -700,16 +702,22 @@ def test_build_execution_metadata_with_full_metadata(
         )
 
     # Verify metadata includes expected fields
-    assert metadata["edge_count"] == 1
-    assert metadata["variable_count"] == 2
+    result = metadata["result"]
+    volatile = metadata["volatile"]
+    assert result["edge_count"] == 1
+    assert result["variable_count"] == 2
     # Comprehensive LLM metadata fields from GenerationMetadata
-    assert "llm_model" in metadata
-    assert "llm_provider" in metadata
-    assert "llm_input_tokens" in metadata
-    assert "llm_output_tokens" in metadata
-    assert "llm_cost_usd" in metadata
-    assert "llm_messages" in metadata
-    assert "from_cache" in metadata
+    assert "llm_model" in result
+    assert "llm_provider" in result
+    assert "llm_input_tokens" in result
+    assert "llm_output_tokens" in result
+    assert "llm_cost_usd" in result
+    assert "llm_messages" in result
+    # Execution measurements are declared volatile, not results
+    assert "cached" in volatile
+    assert "from_cache" in volatile
+    assert "from_cache" not in result
+    assert "cached" not in result
 
 
 # =============================================================================
@@ -817,8 +825,56 @@ def test_run_multiline_llm_response(tmp_path: Path) -> None:
             mode="run",
         )
 
+    result = metadata["result"]
     assert status == "success"
     # Multi-line response should be stored as list
-    assert "llm_response" in metadata
-    assert isinstance(metadata["llm_response"], list)
-    assert len(metadata["llm_response"]) == 5
+    assert "llm_response" in result
+    assert isinstance(result["llm_response"], list)
+    assert len(result["llm_response"]) == 5
+
+
+# =============================================================================
+# volatile split tests
+# =============================================================================
+
+
+# Test that execution measurements are split out of the result fields.
+def test_split_volatile_moves_execution_fields() -> None:
+    """Test that timings and cache flags become volatile, not results."""
+    result, volatile = _split_volatile(
+        {
+            "llm_input_tokens": 412,
+            "llm_latency_ms": 38804,
+            "timestamp": "2026-11-18T18:19:16+00:00",
+            "llm_timestamp": "2026-04-04T11:06:11+00:00",
+            "cached": True,
+            "from_cache": True,
+        }
+    )
+
+    assert result == {"llm_input_tokens": 412, "llm_latency_ms": 38804}
+    assert volatile == {
+        "timestamp": "2026-11-18T18:19:16+00:00",
+        "llm_timestamp": "2026-04-04T11:06:11+00:00",
+        "cached": True,
+        "from_cache": True,
+    }
+
+
+# Test that a result with no measurements leaves the volatile block empty.
+def test_split_volatile_without_measurements() -> None:
+    """Test that a plain result keeps every field and reports no volatile."""
+    result, volatile = _split_volatile({"edge_count": 3})
+
+    assert result == {"edge_count": 3}
+    assert volatile == {}
+
+
+# Test that splitting copies rather than sharing the source mapping.
+def test_split_volatile_copies_its_input() -> None:
+    """Test that splitting leaves the caller's mapping untouched."""
+    source = {"edge_count": 3, "cached": True}
+
+    _split_volatile(source)
+
+    assert source == {"edge_count": 3, "cached": True}

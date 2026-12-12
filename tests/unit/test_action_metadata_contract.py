@@ -71,6 +71,8 @@ def test_generate_graph_metadata_contract(tmp_path: Path) -> None:
     assert envelope["parameters"] == {}
     assert envelope["result"]["edge_count"] == 1
     assert envelope["result"]["variable_count"] == 2
+    assert "cached" not in envelope["result"]
+    assert envelope["volatile"] == {"cached": False}
     assert envelope["provenance"]["provider"] == "causaliq-knowledge"
     assert envelope["provenance"]["action"] == "generate_graph"
     assert envelope["history"] == {}
